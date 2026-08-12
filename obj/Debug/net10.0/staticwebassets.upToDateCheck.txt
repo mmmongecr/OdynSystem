@@ -1,0 +1,5 @@
+wwwroot\js\odyn.js
+wwwroot\img\odyn-care-team.png
+wwwroot\css\odyn.css
+C:\Users\manuel.mora\OneDrive - Thermo Fisher Scientific\Documents\Sistema Odyn 2\Odyn\wwwroot\js\odyn.js
+C:\Users\manuel.mora\OneDrive - Thermo Fisher Scientific\Documents\Sistema Odyn 2\Odyn\wwwroot\css\odyn.css

@@ -1,0 +1,13 @@
+@{ var code = (string)ViewData["ModuleCode"]!; ViewData["Title"] = "Odyn | Módulo"; }
+<div class="app-shell" data-page="module" data-module-code="@code">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">O</span><span>odyn<small>gestión institucional</small></span></a>
+    <nav id="module-nav" aria-label="Módulos clasificados"></nav>
+    <p class="sidebar-footer"><span></span>Demostración estática</p>
+  </aside>
+  <section class="workspace">
+    <header class="topbar"><button class="mobile-menu" id="menu-toggle" aria-label="Abrir menú">☰</button><a class="back-link" href="/">← Panel principal</a><div class="top-actions"><button class="icon-button" id="notify-button" aria-label="Notificaciones">♢<b>3</b></button><button class="profile"><i>MM</i><span>María Mora<small>Administración</small></span>⌄</button></div></header>
+    <main class="content module-page" id="module-page-content"></main>
+  </section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>

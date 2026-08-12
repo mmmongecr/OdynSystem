@@ -1,0 +1,18 @@
+@{ ViewData["Title"] = "Odyn | Gestión institucional"; }
+<div class="app-shell" data-page="home">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="/"><span class="brand-mark">O</span><span>odyn<small>gestión institucional</small></span></a>
+    <nav id="module-nav" aria-label="Módulos clasificados"></nav>
+    <p class="sidebar-footer"><span></span>Demostración estática</p>
+  </aside>
+  <section class="workspace">
+    <header class="topbar"><button class="mobile-menu" id="menu-toggle" aria-label="Abrir menú">☰</button><label class="search">⌕<input id="global-search" placeholder="Buscar módulo o función…"><kbd>Ctrl K</kbd></label><div class="top-actions"><button class="icon-button" id="notify-button" aria-label="Notificaciones">♢<b>3</b></button><button class="profile"><i>MM</i><span>María Mora<small>Administración</small></span>⌄</button></div></header>
+    <main class="content">
+      <section class="hero"><div><p class="eyebrow">MARTES, 11 DE AGOSTO</p><h1>Buenos días, María</h1><p>Un panorama claro para coordinar el cuidado y la operación.</p><a class="primary-button" href="/modulos/AGE">＋ Registrar actividad</a></div><img src="~/img/odyn-care-team.png" alt="Equipo coordinando actividades de atención"></section>
+      <section class="metric-grid"><article><span class="metric blue">♙</span><div>Pacientes activos<strong>248</strong><small class="up">↑ 8 este mes</small></div></article><article><span class="metric amber">◷</span><div>Atenciones hoy<strong>16</strong><small>4 pendientes de confirmar</small></div></article><article><span class="metric coral">!</span><div>Casos prioritarios<strong>3</strong><small class="attention">Requieren seguimiento</small></div></article><article><span class="metric green">▦</span><div>Inventario bajo<strong>7</strong><small>Recursos por reponer</small></div></article></section>
+      <section class="dashboard-grid"><article class="panel"><header><div><p class="eyebrow">AGENDA</p><h2>Próximas actividades</h2></div><a class="text-button" href="/modulos/AGE">Ver agenda →</a></header><div class="timeline"><div><time>08:30</time><b class="cyan"></b><p><strong>Consulta de seguimiento</strong><small>Andrea Ramírez · Consultorio 2</small></p></div><div><time>10:00</time><b class="purple"></b><p><strong>Visita domiciliaria</strong><small>José Castillo · Ruta norte</small></p></div><div><time>14:00</time><b class="amber"></b><p><strong>Reunión de coordinación</strong><small>Equipo de atención</small></p></div></div></article><article class="panel"><header><div><p class="eyebrow">SEGUIMIENTO</p><h2>Prioridades del día</h2></div><a class="text-button" href="/modulos/EMG">Ver casos →</a></header><ul class="priorities"><li><em class="high">Alta</em><p><strong>Solicitud de equipo de movilidad</strong><small>Asignada a Luis Rodríguez</small></p><a href="/modulos/EMG">→</a></li><li><em class="medium">Media</em><p><strong>Renovación de tratamiento</strong><small>Vence mañana</small></p><a href="/modulos/EHM">→</a></li><li><em class="low">Baja</em><p><strong>Comprobante de donación pendiente</strong><small>Finanzas</small></p><a href="/modulos/ING">→</a></li></ul></article></section>
+      <section class="modules"><header><div><p class="eyebrow">MÓDULOS</p><h2>Espacios de trabajo por clasificación</h2></div><span id="module-count"></span></header><div id="module-grid" class="module-groups"></div></section>
+    </main>
+  </section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
